@@ -27,14 +27,14 @@ public:
     
     Minesweeper(int difficulty) {
         if (difficulty == 1) {
-            rows = 9;  cols = 9;  mines = 10;
+            rows = 3;  cols = 3;  mines = 3;
         } 
         else if (difficulty == 2) {
-            rows = 12; cols = 12; mines = 25;
+            rows = 9; cols = 9; mines = 10;
         } 
         else 
         {
-            rows = 16; cols = 16; mines = 40;
+            rows = 15; cols = 15; mines = 30;
         }
 
         gameOver = false;
